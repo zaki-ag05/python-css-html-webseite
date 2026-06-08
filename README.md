@@ -1,26 +1,26 @@
 # python-css-html-webseite
 Dynamische Anmeldung-Webseite (Python CGI)
-📌 Projektbeschreibung
+➡️ Projektbeschreibung
 
 Dieses Projekt ist eine dynamische Webanwendung.
 Benutzer können über ein HTML-Formular persönliche Daten (Vorname, Nachname und Wohnort) eingeben.
 Die Daten werden anschließend an ein Python-CGI-Skript auf dem Server gesendet, verarbeitet und als dynamische HTML-Seite zurückgegeben.
 
-⚙️ Funktionen
+➡️ Funktionen
 Eingabe von Benutzerdaten über ein HTML-Formular
-Verarbeitung der Daten mit Python (CGI)
+Verarbeitung der Daten mit Python
 Dynamische Generierung einer HTML-Antwortseite
 Einfache CSS-Formatierung der Oberfläche
 Serverbasierte Ausführung auf dem PAN-System
 
-🛠️ Verwendete Technologien
+➡️ Verwendete Technologien
 HTML5
 CSS3
 Python 3 (CGI)
 Apache Webserver (PAN-System)
 Git / GitHub
 
-📁 Projektstruktur
+➡️ Projektstruktur
 html/
 │
 ├── index.html
@@ -30,14 +30,14 @@ html/
 └── cgi-bin/
     └── anmeldung.cgi
     
-💡 Mögliche Anwendungsfälle
+➡️ Mögliche Anwendungsfälle
 Dieses Projekt kann als Grundlage für verschiedene Webanwendungen dienen, z. B.:
 
 Online-Registrierungsformulare (z. B. für Kurse oder Veranstaltungen)
 Einfache Benutzeranmeldungssysteme
 Gästebücher oder Feedback-Formulare
 
-🚀 Nutzung
+➡️ Nutzung
 Formular über den Browser öffnen:
 
 http://pan.th-brandenburg.de/~ag05/
