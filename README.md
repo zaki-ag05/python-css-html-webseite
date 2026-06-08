@@ -1,7 +1,7 @@
 # python-css-html-webseite
 Dynamische Anmeldung-Webseite (Python CGI)
-➡️ Projektbeschreibung
 
+➡️ Projektbeschreibung
 Dieses Projekt ist eine dynamische Webanwendung.
 Benutzer können über ein HTML-Formular persönliche Daten (Vorname, Nachname und Wohnort) eingeben.
 Die Daten werden anschließend an ein Python-CGI-Skript auf dem Server gesendet, verarbeitet und als dynamische HTML-Seite zurückgegeben.
