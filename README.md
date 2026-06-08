@@ -52,5 +52,5 @@ GitHub Projekt:
 https://github.com/zaki-ag05/python-css-html-webseite
 
 👥 Autor
-Name: Mohammad Zaki
+Name: Mohammad Zaki, 
 Matrikelnummer: 20250266
